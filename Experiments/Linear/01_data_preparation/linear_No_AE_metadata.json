@@ -1,0 +1,40 @@
+{
+    "tables": {
+        "table": {
+            "columns": {
+                "area": {
+                    "sdtype": "categorical"
+                },
+                "vehicle_power": {
+                    "sdtype": "categorical"
+                },
+                "vehicle_age": {
+                    "sdtype": "numerical"
+                },
+                "driver_age": {
+                    "sdtype": "numerical"
+                },
+                "bonus_malus": {
+                    "sdtype": "numerical"
+                },
+                "vehicle_brand": {
+                    "sdtype": "categorical"
+                },
+                "vehicle_gas": {
+                    "sdtype": "categorical"
+                },
+                "density": {
+                    "sdtype": "numerical"
+                },
+                "region": {
+                    "sdtype": "categorical"
+                },
+                "number_of_claims_artificial": {
+                    "sdtype": "categorical"
+                }
+            }
+        }
+    },
+    "relationships": [],
+    "METADATA_SPEC_VERSION": "V1"
+}

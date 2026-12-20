@@ -1,0 +1,79 @@
+{
+    "tables": {
+        "table": {
+            "columns": {
+                "vehicle_age": {
+                    "sdtype": "numerical"
+                },
+                "driver_age": {
+                    "sdtype": "numerical"
+                },
+                "bonus_malus": {
+                    "sdtype": "numerical"
+                },
+                "vehicle_gas": {
+                    "sdtype": "categorical"
+                },
+                "density": {
+                    "sdtype": "numerical"
+                },
+                "number_of_claims_artificial": {
+                    "sdtype": "categorical"
+                },
+                "area_dim_1": {
+                    "sdtype": "numerical"
+                },
+                "area_dim_2": {
+                    "sdtype": "numerical"
+                },
+                "vehicle_power_dim_1": {
+                    "sdtype": "numerical"
+                },
+                "vehicle_power_dim_2": {
+                    "sdtype": "numerical"
+                },
+                "vehicle_power_dim_3": {
+                    "sdtype": "numerical"
+                },
+                "vehicle_power_dim_4": {
+                    "sdtype": "numerical"
+                },
+                "vehicle_brand_dim_1": {
+                    "sdtype": "numerical"
+                },
+                "vehicle_brand_dim_2": {
+                    "sdtype": "numerical"
+                },
+                "vehicle_brand_dim_3": {
+                    "sdtype": "numerical"
+                },
+                "vehicle_brand_dim_4": {
+                    "sdtype": "numerical"
+                },
+                "region_dim_1": {
+                    "sdtype": "numerical"
+                },
+                "region_dim_2": {
+                    "sdtype": "numerical"
+                },
+                "region_dim_3": {
+                    "sdtype": "numerical"
+                },
+                "region_dim_4": {
+                    "sdtype": "numerical"
+                },
+                "region_dim_5": {
+                    "sdtype": "numerical"
+                },
+                "region_dim_6": {
+                    "sdtype": "numerical"
+                },
+                "region_dim_7": {
+                    "sdtype": "numerical"
+                }
+            }
+        }
+    },
+    "relationships": [],
+    "METADATA_SPEC_VERSION": "V1"
+}

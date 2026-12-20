@@ -1,0 +1,31 @@
+{
+    "tables": {
+        "table": {
+            "columns": {
+                "ownerAge": {
+                    "sdtype": "numerical"
+                },
+                "vehicleAge": {
+                    "sdtype": "numerical"
+                },
+                "geoZone": {
+                    "sdtype": "categorical"
+                },
+                "gender": {
+                    "sdtype": "categorical"
+                },
+                "bonusMalus": {
+                    "sdtype": "categorical"
+                },
+                "vehicleClass": {
+                    "sdtype": "categorical"
+                },
+                "number_of_claims_artificial": {
+                    "sdtype": "categorical"
+                }
+            }
+        }
+    },
+    "relationships": [],
+    "METADATA_SPEC_VERSION": "V1"
+}

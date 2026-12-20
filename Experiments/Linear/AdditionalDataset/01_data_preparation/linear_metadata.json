@@ -1,0 +1,49 @@
+{
+    "tables": {
+        "table": {
+            "columns": {
+                "ownerAge": {
+                    "sdtype": "numerical"
+                },
+                "vehicleAge": {
+                    "sdtype": "numerical"
+                },
+                "gender": {
+                    "sdtype": "categorical"
+                },
+                "geoZone_dim_1": {
+                    "sdtype": "numerical"
+                },
+                "geoZone_dim_2": {
+                    "sdtype": "numerical"
+                },
+                "geoZone_dim_3": {
+                    "sdtype": "numerical"
+                },
+                "vehicleClass_dim_1": {
+                    "sdtype": "numerical"
+                },
+                "vehicleClass_dim_2": {
+                    "sdtype": "numerical"
+                },
+                "vehicleClass_dim_3": {
+                    "sdtype": "numerical"
+                },
+                "bonusMalus_dim_1": {
+                    "sdtype": "numerical"
+                },
+                "bonusMalus_dim_2": {
+                    "sdtype": "numerical"
+                },
+                "bonusMalus_dim_3": {
+                    "sdtype": "numerical"
+                },
+                "number_of_claims_artificial": {
+                    "sdtype": "categorical"
+                }
+            }
+        }
+    },
+    "relationships": [],
+    "METADATA_SPEC_VERSION": "V1"
+}
