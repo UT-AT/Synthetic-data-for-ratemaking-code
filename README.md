@@ -19,7 +19,7 @@ Every script starts with a header that states its group, purpose, inputs, output
 ## Data
 
 - **freMTPL2freq** (Dutang & Charpentier, CASdatasets): the scripts load it with `cellar::cellar_pull("fr_tpl2_policies")`.
-- **dataOhlsson** (Ohlsson & Johansson 2010): from the R package `insuranceData`.
+- **swmotorcycle** (Ohlsson & Johansson 2010): from the R package `CASdatasets`.
 
 ## Running the code
 
